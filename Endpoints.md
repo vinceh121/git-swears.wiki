@@ -1,6 +1,4 @@
-# Endpoints
-
-## Arguments common to all endpoints
+# Arguments common to all endpoints
 
 | Name          | Description                        | Value type      | Required |
 | ------------- |:----------------------------------:|:---------------:|:--------:|
@@ -8,10 +6,10 @@
 | `branch`      | Git branch to start counting into  | String          | false |
 | `messages`    | Whether to count messages or not   | boolean (true by default, set to n to disable) | false |
 
-## count.json
+# count.json
 This endpoint returns the raw data as a JSON object, as such, no extra arguments is required.
 
-## count.png
+# count.png
 This endpoint returns PNG images of graphs.
 
 | Name          | Description                        | Value type      | Required |
@@ -20,4 +18,4 @@ This endpoint returns PNG images of graphs.
 
 Current graph types are:
 * `histogram` - a histogram of the final count of each swear words
-* `timeline` - a timeline showing the total count of swear words in each commit over time
+* `timeline` - a timeline showing the cumulative total count of swear words in each commit over time
