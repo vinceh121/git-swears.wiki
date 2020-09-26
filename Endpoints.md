@@ -6,6 +6,16 @@
 | `branch`      | Git branch to start counting into  | String          | false |
 | `messages`    | Whether to count messages or not   | boolean (true by default, set to n to disable) | false |
 
+
+# HTTP status
+
+When counting is successful, 201 is returned.
+When the response is cached 200 is returned.
+102 is returned when another client has made the same request and it is currently being processed.
+
+Other status codes are to be considered errors.
+
+
 # count.json
 This endpoint returns a JSON object featuring multiple calculated statistics:
 
