@@ -7,7 +7,17 @@
 | `messages`    | Whether to count messages or not   | boolean (true by default, set to n to disable) | false |
 
 # count.json
-This endpoint returns the raw data as a JSON object, as such, no extra arguments is required.
+This endpoint returns a JSON object featuring multiple calculated statistics:
+
+| Key               | Description                                           |
+| ----------------- |:-----------------------------------------------------:|
+| `timeline`        | Commits and the count of swears they introduce/remove |
+| `histogram`       | Total usage of each swear                             |
+| `mostUsed`        | Most used swear word                                  |
+| `total`           | Current number of swears in the repo                  |
+| `includesMessages`| The `messages` query parameter                        |
+| `mainRef`         | The `branch` query parameter                          |
+| `status`          | The returned HTTP status code                         |
 
 # count.png
 This endpoint returns PNG images of graphs.
