@@ -38,4 +38,5 @@ This endpoint returns PNG images of graphs.
 
 Current graph types are:
 * `histogram` - a histogram of the final count of each swear words
-* `timeline` - a timeline showing the cumulative total count of swear words in each commit over time
+* `timeline` - a timeline showing the total count of swear words in each commit over time
+* `timelinecum` - a timeline showing the total cumulative count of swear words in each commit over time
