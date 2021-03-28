@@ -29,12 +29,14 @@ This endpoint returns a JSON object featuring multiple calculated statistics:
 | `mainRef`         | The `branch` query parameter                          |
 | `status`          | The returned HTTP status code                         |
 
-# count.png
-This endpoint returns PNG images of graphs.
+# count.png / count.svg
+This endpoint returns PNG or SVG images of graphs.
 
 | Name          | Description                        | Value type      | Required |
 | ------------- |:----------------------------------:|:---------------:|:--------:|
-| `type`        | Type of graph to generate          | Graph type      | true |
+| `type`        | Type of graph to generate          | Graph type      | true     |
+| `width`       | Width of the generated image       | Integer         | true     |
+| `height`      | Height of the generated image      | Integer         | true     |
 
 Current graph types are:
 * `histogram` - a histogram of the final count of each swear words
